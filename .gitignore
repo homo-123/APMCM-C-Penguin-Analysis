@@ -1,0 +1,14 @@
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+
+# Raw data: do not publish
+data/
+
+# Operating system files
+.DS_Store
+Thumbs.db
